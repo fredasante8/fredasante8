@@ -4,7 +4,7 @@ I'm a designer learning to code.
 
 - 🎨 Currently working on: my portfolio site
 - 🌱 Learning: HTML, CSS, and GitHub
-- 🔗 Find me on [LinkedIn](https://www.linkedin.com/in/fred-asante-2a7013212/))## Hi there 👋
+- 🔗 Find me on [LinkedIn](https://www.linkedin.com/in/fred-asante-2a7013212/))
 
 <!--
 **fredasante8/fredasante8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
